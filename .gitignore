@@ -1,0 +1,29 @@
+# Variables de entorno locales (nunca subir secretos)
+.env
+.env.*
+!.env.example
+
+# Dependencias y compilados
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.o
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+worker/robot
+
+# Entregas generadas y logs
+entregas/
+*.zip
+*.sha256
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

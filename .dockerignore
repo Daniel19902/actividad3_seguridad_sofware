@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+!.env.example
+entregas
+*.log
+**/node_modules
+**/dist
+**/__pycache__
